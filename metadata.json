@@ -1,0 +1,6 @@
+{
+  "name": "TaskPilot AI",
+  "description": "Advanced AI-powered productivity dashboard combining cognitive scheduling, custom Pomodoro focus shield, goal tracking, and career readiness vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
